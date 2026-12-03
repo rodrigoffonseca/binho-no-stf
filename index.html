@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abaixo-assinado: Binho no STF!</title>
+<meta name="description" content="Pelo notório saber jurídico e sede de justiça: Fábio Ribeiro (Binho) no STF!">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --verde:#0b6b3a; --verde-esc:#064826; --amarelo:#ffcc29; --azul:#12307a;
+    --papel:#fbf8f1; --tinta:#1d1d1f; --cinza:#6b6b70; --borda:#e6e1d6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,system-ui,sans-serif;background:var(--papel);color:var(--tinta);line-height:1.55}
+  .faixa{height:8px;background:linear-gradient(90deg,var(--verde) 0 40%,var(--amarelo) 40% 70%,var(--azul) 70%)}
+  header{background:var(--verde-esc);color:#fff;padding:14px 20px;display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px}
+  header .selo{background:var(--amarelo);color:var(--verde-esc);border-radius:6px;padding:2px 8px;font-size:12px}
+  .wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}
+  .hero{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:start}
+  @media(max-width:860px){.hero{grid-template-columns:1fr}}
+  .tag{display:inline-block;background:#fff3c4;color:#7a5b00;border:1px solid #f1d77a;font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;text-transform:uppercase;letter-spacing:.6px}
+  h1{font-family:Merriweather,serif;font-weight:900;font-size:clamp(28px,4.6vw,46px);line-height:1.15;margin:14px 0 12px}
+  h1 em{font-style:normal;color:var(--verde);background:linear-gradient(transparent 62%,#ffe58a 62%)}
+  .sub{font-size:18px;color:#3a3a3e;margin-bottom:22px}
+  .foto{width:100%;aspect-ratio:16/10;border-radius:14px;background:#ddd center/cover no-repeat;border:1px solid var(--borda);position:relative;overflow:hidden;display:flex;align-items:flex-end}
+  .foto .legenda{background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;width:100%;padding:28px 16px 12px;font-size:14px}
+  .foto .toga{position:absolute;top:12px;right:12px;font-size:44px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.4))}
+  .texto h2{font-family:Merriweather,serif;font-size:24px;margin:30px 0 10px}
+  .texto p{margin-bottom:12px;font-size:16.5px}
+  .motivos{list-style:none;display:grid;gap:10px;margin-top:6px}
+  .motivos li{background:#fff;border:1px solid var(--borda);border-left:5px solid var(--verde);border-radius:10px;padding:12px 14px}
+  .motivos b{color:var(--verde-esc)}
+  .card{background:#fff;border:1px solid var(--borda);border-radius:16px;padding:22px;box-shadow:0 10px 30px -18px rgba(0,0,0,.35);position:sticky;top:16px}
+  .num{font-size:40px;font-weight:800;color:var(--verde-esc);font-variant-numeric:tabular-nums}
+  .meta{color:var(--cinza);font-size:14px}
+  .barra{height:12px;background:#ece7db;border-radius:99px;overflow:hidden;margin:12px 0 6px}
+  .barra span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--verde),#19a35b);border-radius:99px;transition:width .6s ease}
+  .agora{font-size:13px;color:#b23b00;font-weight:600;margin:8px 0 16px;display:flex;align-items:center;gap:6px}
+  .pulse{width:8px;height:8px;border-radius:50%;background:#e04a00;animation:p 1.2s infinite}
+  @keyframes p{0%{box-shadow:0 0 0 0 rgba(224,74,0,.6)}100%{box-shadow:0 0 0 10px rgba(224,74,0,0)}}
+  form{display:grid;gap:10px}
+  label{font-size:13px;font-weight:600;color:#444}
+  input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d4cebf;border-radius:9px;font:inherit;font-size:15px;background:#fffdf8}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--amarelo);border-color:var(--verde)}
+  textarea{resize:vertical;min-height:64px}
+  .check{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:#444}
+  .check input{width:auto;margin-top:3px}
+  button{background:var(--verde);color:#fff;border:0;border-radius:10px;padding:14px;font-size:17px;font-weight:800;cursor:pointer;transition:transform .08s,background .2s}
+  button:hover{background:var(--verde-esc)}
+  button:active{transform:scale(.98)}
+  .obrigado{display:none;text-align:center;padding:10px 4px}
+  .obrigado .big{font-size:48px}
+  .obrigado h3{font-family:Merriweather,serif;margin:6px 0}
+  .compartilhar{display:flex;gap:8px;justify-content:center;margin-top:12px;flex-wrap:wrap}
+  .compartilhar a,.compartilhar button{font-size:14px;padding:9px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+  .wa{background:#25d366;color:#fff}
+  .cp{background:#eee;color:#222}
+  .privado{font-size:11.5px;color:var(--cinza);margin-top:10px;text-align:center}
+  .feed h2{font-family:Merriweather,serif;font-size:22px;margin:40px 0 12px}
+  .lista{display:grid;gap:8px}
+  .ass{background:#fff;border:1px solid var(--borda);border-radius:10px;padding:10px 14px;display:flex;gap:12px;align-items:flex-start;animation:entra .4s ease}
+  @keyframes entra{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+  .av{flex:0 0 36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px}
+  .ass .quem{font-weight:700;font-size:14.5px}
+  .ass .onde{color:var(--cinza);font-weight:400;font-size:13px}
+  .ass .msg{font-size:14px;color:#333;margin-top:2px}
+  .ass.voce{border-color:var(--amarelo);background:#fffbea}
+  footer{text-align:center;color:var(--cinza);font-size:12.5px;padding:24px 20px 40px;border-top:1px solid var(--borda)}
+  #confete{position:fixed;inset:0;pointer-events:none;z-index:50}
+</style>
+</head>
+<body>
+<canvas id="confete"></canvas>
+<div class="faixa"></div>
+<header>✍️ Assina Aí Brasil <span class="selo">PETIÇÃO EM ALTA</span></header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="texto">
+      <span class="tag">🔥 Mobilização nacional</span>
+      <h1>Presidente Lula, indique <em id="t-nome">Binho</em> para o STF!</h1>
+      <p class="sub" id="t-sub">O Brasil merece um ministro à altura. E ninguém está mais à altura do que ele (principalmente depois de dois chopes).</p>
+
+      <div class="foto" id="foto">
+        <span class="toga">⚖️</span>
+        <div class="legenda" id="t-legenda">Nosso futuro ministro, em momento de profunda reflexão jurídica.</div>
+      </div>
+
+      <h2>Por que ele?</h2>
+      <p id="t-intro">Há anos acompanhamos a trajetória deste brasileiro exemplar. Chegou a hora de o Planalto reconhecer o que todos nós já sabemos:</p>
+      <ul class="motivos" id="motivos"></ul>
+
+      <h2>O que pedimos</h2>
+      <p>Pedimos respeitosamente ao Excelentíssimo Senhor Presidente da República que considere, em razão de seu notório saber jurídico e de sua sede de justiça, o nome de <b class="nome">Fábio Ribeiro</b>, o Binho, para a próxima vaga no Supremo Tribunal Federal, e que a sabatina no Senado seja transmitida em telão no churrasco.</p>
+    </div>
+
+    <aside class="card" id="assinar">
+      <div class="num" id="contador">0</div>
+      <div class="meta">assinaturas de <b id="meta">100.000</b></div>
+      <div class="barra"><span id="barra"></span></div>
+      <div class="agora"><span class="pulse"></span><span id="online">312 pessoas assinando agora</span></div>
+
+      <form id="form" autocomplete="off" novalidate>
+        <div><label for="f-nome">Nome completo</label><input id="f-nome" required placeholder="Seu nome"></div>
+        <div><label for="f-cidade">Cidade / UF</label><input id="f-cidade" placeholder="Ex.: Campinas, SP"></div>
+        <div><label for="f-voto">Seu nível de apoio</label>
+          <select id="f-voto">
+            <option>Total e irrestrito</option>
+            <option>Apoio, desde que ele pague a próxima rodada</option>
+            <option>Só assino se ele não tiver toga emprestada</option>
+            <option>Eu mesmo vou costurar a toga</option>
+          </select></div>
+        <div><label for="f-msg">Recado ao futuro ministro (opcional)</label><textarea id="f-msg" placeholder="Escreva algo inspirador..."></textarea></div>
+        <label class="check"><input type="checkbox" id="f-ok" checked> Declaro que conheço o indicado e mesmo assim apoio.</label>
+        <button type="submit">✍️ Assinar agora</button>
+        <p class="privado">🔒 Nenhum dado é enviado ou armazenado. Sua assinatura existe apenas nesta aba.</p>
+      </form>
+
+      <div class="obrigado" id="obrigado">
+        <div class="big">🎉</div>
+        <h3>Assinatura registrada!</h3>
+        <p>Você é a assinatura nº <b id="minha">0</b>. O Planalto foi (espiritualmente) notificado.</p>
+        <div class="compartilhar">
+          <a class="wa" id="wa" target="_blank" rel="noopener">Compartilhar no WhatsApp</a>
+          <button class="cp" id="cp" type="button">Copiar link</button>
+        </div>
+        <p class="privado"><a href="#" id="denovo">Assinar de novo com outro nome</a></p>
+      </div>
+    </aside>
+  </div>
+
+  <section class="feed">
+    <h2>Últimas assinaturas</h2>
+    <div class="lista" id="lista"></div>
+  </section>
+</div>
+
+<footer>
+  Isto é uma brincadeira entre amigos. Não é uma petição real e não tem nenhuma relação com o Governo Federal ou o STF.<br>
+  Nenhum dado digitado aqui sai do seu navegador.
+</footer>
+
+<script>
+/* =========================================================
+   CONFIGURAÇÃO: edite só esta parte
+   ========================================================= */
+const CONFIG = {
+  nome: "Fábio Ribeiro",            // nome completo do amigo
+  apelido: "Binho",                   // como ele aparece no título
+  foto: "",                           // URL da foto, ou "foto.jpg" se subir no repositório
+  legenda: "Nosso futuro ministro, em momento de profunda reflexão jurídica.",
+  subtitulo: "Pelo seu notório saber jurídico e sua incansável sede de justiça, o Brasil pede: Fábio Ribeiro, o Binho, no Supremo Tribunal Federal!",
+  motivos: [
+    ["Notório saber jurídico:", "já leu os Termos de Uso de um aplicativo até o fim. Uma vez."],
+    ["Sede de justiça:", "não descansa enquanto a conta do bar não for dividida de forma justa e proporcional."],
+    ["Reputação ilibada:", "nunca furou fila de churrasco (que a gente tenha visto)."],
+    ["Domínio da oratória:", "consegue falar 40 minutos sobre qualquer assunto, inclusive os que não conhece."],
+    ["Já tem a postura:", "cruza os braços e diz \"veja bem\" com perfeição."],
+  ],
+  inicial: 48713,                     // número inicial de assinaturas
+  meta: 100000,                       // meta
+};
+/* ========================================================= */
+
+const $ = s => document.querySelector(s);
+const fmt = n => n.toLocaleString("pt-BR");
+
+// aplica configuração
+document.title = `Abaixo-assinado: ${CONFIG.apelido} no STF!`;
+$("#t-nome").textContent = CONFIG.apelido;
+document.querySelectorAll(".nome").forEach(e => e.textContent = CONFIG.nome);
+$("#t-sub").textContent = CONFIG.subtitulo;
+$("#t-legenda").textContent = CONFIG.legenda;
+$("#meta").textContent = fmt(CONFIG.meta);
+if (CONFIG.foto) $("#foto").style.backgroundImage = `url("${CONFIG.foto}")`;
+else $("#foto").style.background = "linear-gradient(135deg,#0b6b3a,#12307a)";
+$("#motivos").innerHTML = CONFIG.motivos.map(([b,t]) => `<li><b>${b}</b> ${t}</li>`).join("");
+
+// contador (tudo em memória)
+let total = CONFIG.inicial;
+function atualiza(){
+  $("#contador").textContent = fmt(total);
+  $("#barra").style.width = Math.min(100, total / CONFIG.meta * 100) + "%";
+}
+atualiza();
+
+// assinaturas falsas
+const nomes = ["Ana P.","Carlos M.","Juliana R.","Marcos T.","Beatriz L.","Rafael S.","Fernanda C.","Lucas O.","Patrícia G.","Thiago B.","Camila F.","Rodrigo A.","Larissa N.","Gustavo H.","Renata V.","Diego K.","Tia do zap","Vizinho do 302","Seu Zé da padaria","Ex-chefe (anônimo)"];
+const cidades = ["São Paulo, SP","Rio de Janeiro, RJ","Belo Horizonte, MG","Recife, PE","Porto Alegre, RS","Salvador, BA","Curitiba, PR","Fortaleza, CE","Goiânia, GO","Manaus, AM","Florianópolis, SC","Belém, PA","Natal, RN","Campinas, SP","Brasília, DF"];
+const msgs = ["Finalmente alguém com bom senso!","Ele me deve 50 reais, mas apoio mesmo assim.","Toga já encomendada.","Melhor que muito ministro aí.","Se ele for, quero carona no jatinho.","Conheço desde a escola, sempre foi assim, metido a juiz.","Indica logo, presidente!","Já tá treinando o voto de 3 horas.","Aprovado pela família inteira.","","","Brasil precisa disso.","Assinei duas vezes de tanta emoção."];
+const cores = ["#0b6b3a","#12307a","#b23b00","#7a3fb0","#c2185b","#00838f","#5d4037","#ef6c00"];
+const pick = a => a[Math.floor(Math.random()*a.length)];
+const esc = s => s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function addAss(nome, cidade, msg, voce=false, quando="agora mesmo"){
+  const d = document.createElement("div");
+  d.className = "ass" + (voce ? " voce" : "");
+  d.innerHTML = `<div class="av" style="background:${pick(cores)}">${esc(nome.trim()[0]||"?").toUpperCase()}</div>
+    <div><div class="quem">${esc(nome)} <span class="onde">· ${esc(cidade||"Brasil")} · ${quando}</span></div>
+    ${msg ? `<div class="msg">“${esc(msg)}”</div>` : ""}</div>`;
+  const l = $("#lista");
+  l.prepend(d);
+  while (l.children.length > 12) l.lastChild.remove();
+}
+for (let i = 8; i >= 1; i--) addAss(pick(nomes), pick(cidades), pick(msgs), false, `há ${i*2} min`);
+
+// "movimento" ao vivo
+setInterval(() => { total += 1 + Math.floor(Math.random()*4); atualiza(); }, 2500);
+setInterval(() => { addAss(pick(nomes), pick(cidades), pick(msgs)); }, 7000);
+setInterval(() => { $("#online").textContent = `${200 + Math.floor(Math.random()*400)} pessoas assinando agora`; }, 4000);
+
+// formulário: não envia nada, só mexe na página
+$("#form").addEventListener("submit", e => {
+  e.preventDefault();
+  const nome = $("#f-nome").value.trim();
+  if (!nome){ $("#f-nome").focus(); $("#f-nome").style.borderColor="#d32f2f"; return; }
+  total += 1; atualiza();
+  const msg = $("#f-msg").value.trim() || $("#f-voto").value;
+  addAss(nome, $("#f-cidade").value.trim(), msg, true);
+  $("#minha").textContent = fmt(total);
+  $("#form").style.display = "none";
+  $("#obrigado").style.display = "block";
+  $("#form").reset(); $("#f-ok").checked = true;
+  confete();
+});
+$("#denovo").addEventListener("click", e => {
+  e.preventDefault();
+  $("#obrigado").style.display = "none"; $("#form").style.display = "grid";
+});
+
+// compartilhar
+const txt = `Assinei o abaixo-assinado para o ${CONFIG.apelido} ser indicado ao STF! Assina também: ${location.href}`;
+$("#wa").href = "https://wa.me/?text=" + encodeURIComponent(txt);
+$("#cp").addEventListener("click", () => {
+  navigator.clipboard?.writeText(location.href);
+  $("#cp").textContent = "Link copiado!";
+  setTimeout(() => $("#cp").textContent = "Copiar link", 1800);
+});
+
+// confete
+function confete(){
+  const c = $("#confete"), x = c.getContext("2d");
+  c.width = innerWidth; c.height = innerHeight;
+  const cs = ["#0b6b3a","#ffcc29","#12307a","#ffffff"];
+  const ps = Array.from({length:160}, () => ({x:Math.random()*c.width, y:-20-Math.random()*c.height*.5, r:4+Math.random()*5, vy:2+Math.random()*3, vx:-1.5+Math.random()*3, a:Math.random()*6, c:pick(cs)}));
+  let f = 0;
+  (function loop(){
+    x.clearRect(0,0,c.width,c.height);
+    ps.forEach(p => { p.y+=p.vy; p.x+=p.vx; p.a+=.1;
+      x.save(); x.translate(p.x,p.y); x.rotate(p.a); x.fillStyle=p.c; x.fillRect(-p.r/2,-p.r/2,p.r,p.r*1.6); x.restore(); });
+    if (++f < 220) requestAnimationFrame(loop); else x.clearRect(0,0,c.width,c.height);
+  })();
+}
+</script>
+</body>
+</html>
